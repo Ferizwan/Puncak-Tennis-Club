@@ -166,7 +166,4 @@ php artisan queue:listen
 5. Status booking berubah sesuai hasil pembayaran.
 6. Invoice dan ticket dapat diunduh setelah transaksi selesai.
 
-## License
-
-Proyek ini dibuat untuk kebutuhan pengembangan internal dan portofolio. Jika kamu ingin menambahkan lisensi open-source, sesuaikan bagian ini dengan lisensi yang dipilih.
 
